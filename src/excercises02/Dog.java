@@ -20,7 +20,6 @@ public class Dog {
         age = newAge;
     }
 
-
     //Skapa metoden printAge()
     //Bara göra något eller även svara med information?
     //Bara göra något! dvs. skriv ut age => void
