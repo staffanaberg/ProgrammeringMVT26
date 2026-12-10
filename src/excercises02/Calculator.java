@@ -25,6 +25,25 @@ public class Calculator {
         return (number1 + number2);
     }
 
+    public double sub() {
+        return number1 - number2;
+    }
+
+    public double mul() {
+        return number1 * number2;
+    }
+
+    public double div() {
+        return number1 / number2;
+    }
+
+    // number1 - number2
+    // 5.0 - 10.0 => -5.0 dvs. double
+
+    public void add1() {
+        System.out.println(number1 + number2);
+    }
+
 
 
 

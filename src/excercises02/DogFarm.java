@@ -9,6 +9,9 @@ public class DogFarm {
         //Fruit pear = new Fruit("Green");
 
         //Datatyp variabelnamn = new konstuktor();
+
+
+
         Dog fido = new Dog(); //sätter age = 0
         fido.printAge(); //skriv ut age:
         fido.setAge(15); //sätter age = 15
